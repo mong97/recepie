@@ -1,0 +1,79 @@
+{
+  "recipes": [
+    {
+      "id": "kimchi-fried-rice",
+      "title": "김치볶음밥",
+      "description": "잘 익은 김치로 만드는 매콤하고 간단한 한 그릇 요리.",
+      "baseServings": 2,
+      "cookingTimeMinutes": 15,
+      "difficulty": "쉬움",
+      "ingredients": [
+        {
+          "name": "김치",
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "name": "밥",
+          "amount": 2,
+          "unit": "공기"
+        },
+        {
+          "name": "고추장",
+          "amount": 1,
+          "unit": "큰술"
+        },
+        {
+          "name": "참기름",
+          "amount": 1,
+          "unit": "큰술"
+        },
+        {
+          "name": "계란",
+          "amount": 2,
+          "unit": "개"
+        }
+      ],
+      "steps": [
+        {
+          "description": "김치를 가위나 칼로 잘게 썰어줍니다."
+        },
+        {
+          "description": "식용유를 두른 팬에 김치를 넣고 3분간 볶습니다.",
+          "timerSeconds": 180
+        },
+        {
+          "description": "밥과 고추장을 넣고 골고루 섞으며 볶아줍니다."
+        },
+        {
+          "description": "불을 끄고 참기름을 두른 뒤, 계란후라이를 올려 마무리합니다."
+        }
+      ]
+    },
+    {
+      "id": "1766139544443",
+      "title": "꿀꿀이죽",
+      "description": "모두 아는 라면죽\n\n1. 라면을 끓인다\n2. 면은 제일 나중에\n3. 각종 기호품을 넣는다",
+      "baseServings": 2,
+      "cookingTimeMinutes": 30,
+      "difficulty": "보통",
+      "ingredients": [
+        {
+          "name": "안성탕면",
+          "amount": 1,
+          "unit": ""
+        },
+        {
+          "name": "파",
+          "amount": 1,
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "description": "1. 라면을 끓인다 2. 면은 제일 나중에 3. 각종 기호품을 넣는다"
+        }
+      ]
+    }
+  ]
+}
